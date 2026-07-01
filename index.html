@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script id="_waul7d">var _wau = _wau || []; _wau.push(["dynamic", "muzan", "l7d", "000000ffffff", "small"]);</script><script async src="//waust.at/d.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>Solteras cerca de ti - Chat gratis</title>
+    
+    <meta property="og:title" content="Encuentra solteras cerca de ti">
+    <meta property="og:image" content="https://manage.impactnexa.com/og/citasserias.jpg">
+    <meta name="theme-color" content="#ff4b2b">
+    
+    <style>
+        :root {
+            --primary: #ff4b2b;
+            --primary-dark: #e63e1f;
+            --text: #2d3436;
+            --bg: #f8f9fa;
+            --white: #fff;
+            --gray: #636e72;
+            --border: #dfe6e9;
+            --shadow: 0 4px 12px rgba(0,0,0,0.08);
+            --radius: 12px;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background: var(--bg);
+            color: var(--text);
+            padding-bottom: 80px;
+            -webkit-font-smoothing: antialiased;
+        }
+        .header {
+            background: var(--white);
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .logo {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+        .logo span {
+            color: #2d3436;
+        }
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .lang-select {
+            padding: 5px 8px;
+            border-radius: 15px;
+            border: 1px solid var(--border);
+            font-size: 13px;
+            background: var(--white);
+            outline: none;
+            cursor: pointer;
+        }
+        .header-btn {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary);
+            text-decoration: none;
+            border: 1px solid var(--primary);
+            padding: 6px 14px;
+            border-radius: 20px;
+        }
+        .subheader {
+            padding: 20px;
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .subheader h2 {
+            font-size: 18px;
+            color: #2d3436;
+            margin-bottom: 5px;
+        }
+        .subheader p {
+            font-size: 13px;
+            color: #636e72;
+        }
+        .search-bar {
+            margin-top: 15px;
+            position: relative;
+        }
+        .search-bar input {
+            width: 100%;
+            padding: 12px 15px;
+            padding-right: 40px;
+            border: 1px solid var(--border);
+            border-radius: 25px;
+            font-size: 15px;
+            background: #fff;
+            transition: all .2s;
+        }
+        .search-bar input:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(255,75,43,0.1);
+        }
+        .search-bar button {
+            position: absolute;
+            right: 5px;
+            top: 5px;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 10px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 12px;
+        }
+        .card {
+            background: var(--white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            position: relative;
+            cursor: pointer;
+            transition: transform .2s;
+        }
+        .card:hover {
+            transform: translateY(-3px);
+        }
+        .card-img {
+            width: 100%;
+            aspect-ratio: 3/4;
+            object-fit: cover;
+            display: block;
+            background: #eee;
+        }
+        .card-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: rgba(255,255,255,0.95);
+            color: #00b894;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 8px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .card-info {
+            padding: 12px;
+        }
+        .card-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #2d3436;
+            margin-bottom: 2px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .verified {
+            color: #0984e3;
+            font-size: 14px;
+        }
+        .card-meta {
+            font-size: 12px;
+            color: #b2bec3;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .card-btn {
+            display: block;
+            width: 100%;
+            margin-top: 10px;
+            padding: 8px 0;
+            background: #ff4b2b;
+            color: white;
+            text-align: center;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            z-index: 5;
+            position: relative;
+            transition: background 0.2s;
+        }
+        .card-btn:hover {
+            background: #e04022;
+        }
+        .sticky-cta {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary);
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 16px;
+            box-shadow: 0 10px 20px rgba(255,75,43,0.4);
+            z-index: 100;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: all .3s;
+        }
+        .sticky-cta:hover {
+            background: var(--primary-dark);
+            transform: translateX(-50%) scale(1.02);
+        }
+        @media(min-width:768px) {
+            .grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) }
+            .sticky-cta { bottom: 30px }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <a href="/" class="logo">Citas<span>Serias</span></a>
+        <div class="header-right">
+            <select id="language-switcher" class="lang-select">
+                <option value="es">ES</option>
+                <option value="ro">RO</option>
+                <option value="nl">NL</option>
+                <option value="de">DE</option>
+                <option value="pl">PL</option>
+                <option value="it">IT</option>
+                <option value="cs">CS</option>
+                <option value="fr">FR</option>
+                <option value="sv">SV</option>
+                <option value="da">DA</option>
+                <option value="no">NO</option>
+                <option value="pt">PT</option>
+                <option value="en">EN</option>
+            </select>
+            <a href="https://stackgolink.app/smartlll" class="header-btn" data-i18n="login_btn">Iniciar sesión</a>
+        </div>
+    </div>
+
+    <div class="subheader">
+        <h2 data-i18n="hero_title">Encuentra mujeres ideales en <span id="city-name">Valera</span></h2>
+        <p data-i18n="hero_subtitle">Más de 12.000 usuarias activas están en línea ahora.</p>
+        <div class="search-bar">
+            <input type="text" id="si" data-i18n-placeholder="search_placeholder" placeholder="Buscar por edad, nombre...">
+            <button id="sb">🔍</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="grid" id="cc">
+            
+            <div class="card" onclick="window.location.href='https://stackgolink.app/smartlll'">
+                <img src="https://citasserias.com/images/content/IMPORT/noa-ad373b.jpg" class="card-img" loading="lazy">
+                <div class="card-badge" data-i18n="verified_badge">✨ Verificada</div>
+                <div class="card-info">
+                    <div class="card-name">Noa <span class="verified">✓</span></div>
+                    <div class="card-meta"><span data-i18n="status_offline">⚪ Desconectada</span> • <span class="profile-city">Valera</span></div>
+                    <button class="card-btn" data-i18n="contact_btn">💌 Contactar</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="window.location.href='https://stackgolink.app/smartlll'">
+                <img src="https://citasserias.com/images/content/IMPORT/esperanza-95f4fe.jpg" class="card-img" loading="lazy">
+                <div class="card-badge" data-i18n="verified_badge">✨ Verificada</div>
+                <div class="card-info">
+                    <div class="card-name">Esperanza <span class="verified">✓</span></div>
+                    <div class="card-meta"><span data-i18n="status_recent">🟠 Activa hace poco</span> • <span class="profile-city">Valera</span></div>
+                    <button class="card-btn" data-i18n="contact_btn">💌 Contactar</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="window.location.href='https://stackgolink.app/smartlll'">
+                <img src="https://citasserias.com/images/content/IMPORT/gabriela-856a1a.jpg" class="card-img" loading="lazy">
+                <div class="card-badge" data-i18n="verified_badge">✨ Verificada</div>
+                <div class="card-info">
+                    <div class="card-name">Gabriela <span class="verified">✓</span></div>
+                    <div class="card-meta"><span data-i18n="status_now">🟡 Activa ahora</span> • <span class="profile-city">Valera</span></div>
+                    <button class="card-btn" data-i18n="contact_btn">💌 Contactar</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="window.location.href='https://stackgolink.app/smartlll'">
+                <img src="https://citasserias.com/images/content/IMPORT/eva-6561ef.png" class="card-img" loading="lazy">
+                <div class="card-badge" data-i18n="verified_badge">✨ Verificada</div>
+                <div class="card-info">
+                    <div class="card-name">Eva <span class="verified">✓</span></div>
+                    <div class="card-meta"><span data-i18n="status_online">🟢 En línea</span> • <span class="profile-city">Valera</span></div>
+                    <button class="card-btn" data-i18n="contact_btn">💌 Contactar</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="window.location.href='https://stackgolink.app/smartlll'">
+                <img src="https://citasserias.com/images/content/IMPORT/marta-485836.jpg" class="card-img" loading="lazy">
+                <div class="card-badge" data-i18n="verified_badge">✨ Verificada</div>
+                <div class="card-info">
+                    <div class="card-name">Marta <span class="verified">✓</span></div>
+                    <div class="card-meta"><span data-i18n="status_recent">🟠 Activa hace poco</span> • <span class="profile-city">Valera</span></div>
+                    <button class="card-btn" data-i18n="contact_btn">💌 Contactar</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="window.location.href='https://stackgolink.app/smartlll'">
+                <img src="https://citasserias.com/images/content/IMPORT/pilar-b5da36.jpg" class="card-img" loading="lazy">
+                <div class="card-badge" data-i18n="verified_badge">✨ Verificada</div>
+                <div class="card-info">
+                    <div class="card-name">Pilar <span class="verified">✓</span></div>
+                    <div class="card-meta"><span data-i18n="status_offline">⚪ Desconectada</span> • <span class="profile-city">Valera</span></div>
+                    <button class="card-btn" data-i18n="contact_btn">💌 Contactar</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="window.location.href='https://stackgolink.app/smartlll'">
+                <img src="https://citasserias.com/images/content/IMPORT/iris-98580f.jpg" class="card-img" loading="lazy">
+                <div class="card-badge" data-i18n="verified_badge">✨ Verificada</div>
+                <div class="card-info">
+                    <div class="card-name">Iris <span class="verified">✓</span></div>
+                    <div class="card-meta"><span data-i18n="status_now">🟡 Activa ahora</span> • <span class="profile-city">Valera</span></div>
+                    <button class="card-btn" data-i18n="contact_btn">💌 Contactar</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="window.location.href='https://stackgolink.app/smartlll'">
+                <img src="https://citasserias.com/images/content/IMPORT/visitacion-5c420b.jpg" class="card-img" loading="lazy">
+                <div class="card-badge" data-i18n="verified_badge">✨ Verificada</div>
+                <div class="card-info">
+                    <div class="card-name">Visitación <span class="verified">✓</span></div>
+                    <div class="card-meta"><span data-i18n="status_now">🟡 Activa ahora</span> • <span class="profile-city">Valera</span></div>
+                    <button class="card-btn" data-i18n="contact_btn">💌 Contactar</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="window.location.href='https://stackgolink.app/smartlll'">
+                <img src="https://citasserias.com/images/content/IMPORT/selena-72ae1a.webp" class="card-img" loading="lazy">
+                <div class="card-badge" data-i18n="verified_badge">✨ Verificada</div>
+                <div class="card-info">
+                    <div class="card-name">Selena <span class="verified">✓</span></div>
+                    <div class="card-meta"><span data-i18n="status_now">🟡 Activa ahora</span> • <span class="profile-city">Valera</span></div>
+                    <button class="card-btn" data-i18n="contact_btn">💌 Contactar</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="window.location.href='https://stackgolink.app/smartlll'">
+                <img src="https://citasserias.com/images/content/IMPORT/martina-065f07.jpg" class="card-img" loading="lazy">
+                <div class="card-badge" data-i18n="verified_badge">✨ Verificada</div>
+                <div class="card-info">
+                    <div class="card-name">Martina <span class="verified">✓</span></div>
+                    <div class="card-meta"><span data-i18n="status_offline">⚪ Desconectada</span> • <span class="profile-city">Valera</span></div>
+                    <button class="card-btn" data-i18n="contact_btn">💌 Contactar</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="window.location.href='https://stackgolink.app/smartlll'">
+                <img src="https://citasserias.com/images/content/IMPORT/rocio-bb6313.png" class="card-img" loading="lazy">
+                <div class="card-badge" data-i18n="verified_badge">✨ Verificada</div>
+                <div class="card-info">
+                    <div class="card-name">Rocío <span class="verified">✓</span></div>
+                    <div class="card-meta"><span data-i18n="status_offline">⚪ Desconectada</span> • <span class="profile-city">Valera</span></div>
+                    <button class="card-btn" data-i18n="contact_btn">💌 Contactar</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="window.location.href='https://stackgolink.app/smartlll'">
+                <img src="https://citasserias.com/images/content/IMPORT/zaida-879226.webp" class="card-img" loading="lazy">
+                <div class="card-badge" data-i18n="verified_badge">✨ Verificada</div>
+                <div class="card-info">
+                    <div class="card-name">Zaida <span class="verified">✓</span></div>
+                    <div class="card-meta"><span data-i18n="status_online">🟢 En línea</span> • <span class="profile-city">Valera</span></div>
+                    <button class="card-btn" data-i18n="contact_btn">💌 Contactar</button>
+                </div>
+            </div>
+
+        </div>
+        <div id="sn" style="text-align:center;padding:30px;color:#b2bec3;font-size:14px;display:none;" data-i18n="loading_text">Cargando perfiles...</div>
+    </div>
+
+    <a href="https://stackgolink.app/smartlll" class="sticky-cta">
+        <span>💬</span> <span data-i18n="sticky_btn">Regístrate gratis ahora</span>
+    </a>
+
+    <footer style="text-align:center;padding:30px;font-size:12px;color:#b2bec3">
+        <a href="/terms" style="color:inherit" data-i18n="footer_terms">Términos</a> • 
+        <a href="/privacy" style="color:inherit" data-i18n="footer_privacy">Privacidad</a> • 
+        <a href="/contact" style="color:inherit" data-i18n="footer_contact">Contacto</a>
+        <br><br>© 2025 CitasSerias <span id="footer-lang">ES</span>
+    </footer>
+
+    <script>
+    const AL = "https://stackgolink.app/smartlll";
+    let uc = "Valera"; // Ciudad predeterminada si falla ipinfo
+
+    // Diccionario con traducciones para los 13 idiomas solicitados
+    const translations = {
+        es: {
+            login_btn: "Iniciar sesión",
+            hero_title: "Encuentra mujeres ideales en {city}",
+            hero_subtitle: "Más de 12.000 usuarias activas están en línea ahora.",
+            search_placeholder: "Buscar por edad, nombre...",
+            verified_badge: "✨ Verificada",
+            status_offline: "⚪ Desconectada",
+            status_recent: "🟠 Activa hace poco",
+            status_now: "🟡 Activa ahora",
+            status_online: "🟢 En línea",
+            contact_btn: "💌 Contactar",
+            loading_text: "Cargando perfiles...",
+            sticky_btn: "Regístrate gratis ahora",
+            footer_terms: "Términos",
+            footer_privacy: "Privacidad",
+            footer_contact: "Contacto"
+        },
+        ro: {
+            login_btn: "Autentificare",
+            hero_title: "Găsește femei ideale în {city}",
+            hero_subtitle: "Peste 12.000 de utilizatoare active sunt online acum.",
+            search_placeholder: "Caută după vârstă, nume...",
+            verified_badge: "✨ Verificată",
+            status_offline: "⚪ Deconectată",
+            status_recent: "🟠 Activă recent",
+            status_now: "🟡 Activă acum",
+            status_online: "🟢 Online",
+            contact_btn: "💌 Contact",
+            loading_text: "Se încarcă profilurile...",
+            sticky_btn: "Înregistrează-te gratuit acum",
+            footer_terms: "Termeni",
+            footer_privacy: "Confidențialitate",
+            footer_contact: "Contact"
+        },
+        nl: {
+            login_btn: "Inloggen",
+            hero_title: "Vind ideale vrouwen in {city}",
+            hero_subtitle: "Meer dan 12.000 actieve gebruikers zijn nu online.",
+            search_placeholder: "Zoek op leeftijd, naam...",
+            verified_badge: "✨ Geverifieerd",
+            status_offline: "⚪ Offline",
+            status_recent: "🟠 Onlangs actief",
+            status_now: "🟡 Nu actief",
+            status_online: "🟢 Online",
+            contact_btn: "💌 Contact",
+            loading_text: "Profielen laden...",
+            sticky_btn: "Nu gratis registreren",
+            footer_terms: "Voorwaarden",
+            footer_privacy: "Privacy",
+            footer_contact: "Contact"
+        },
+        de: {
+            login_btn: "Einloggen",
+            hero_title: "Finden Sie ideale Frauen in {city}",
+            hero_subtitle: "Mehr als 12.000 aktive Nutzerinnen sind jetzt online.",
+            search_placeholder: "Suche nach Alter, Name...",
+            verified_badge: "✨ Verifiziert",
+            status_offline: "⚪ Offline",
+            status_recent: "🟠 Vor kurzem aktiv",
+            status_now: "🟡 Jetzt aktiv",
+            status_online: "🟢 Online",
+            contact_btn: "💌 Kontaktieren",
+            loading_text: "Profile werden geladen...",
+            sticky_btn: "Jetzt kostenlos registrieren",
+            footer_terms: "Bedingungen",
+            footer_privacy: "Datenschutz",
+            footer_contact: "Kontakt"
+        },
+        pl: {
+            login_btn: "Zaloguj się",
+            hero_title: "Znajdź idealne kobiety w {city}",
+            hero_subtitle: "Ponad 12 000 aktywnych użytkowniczek jest teraz online.",
+            search_placeholder: "Szukaj według wieku, imienia...",
+            verified_badge: "✨ Zweryfikowana",
+            status_offline: "⚪ Wylogowana",
+            status_recent: "🟠 Ostatnio aktywna",
+            status_now: "🟡 Aktywna teraz",
+            status_online: "🟢 Online",
+            contact_btn: "💌 Kontakt",
+            loading_text: "Ładowanie profili...",
+            sticky_btn: "Zarejestruj się teraz za darmo",
+            footer_terms: "Regulamin",
+            footer_privacy: "Prywatność",
+            footer_contact: "Kontakt"
+        },
+        it: {
+            login_btn: "Accedi",
+            hero_title: "Trova le donne ideali a {city}",
+            hero_subtitle: "Più di 12.000 utenti attive sono online ora.",
+            search_placeholder: "Cerca per età, nome...",
+            verified_badge: "✨ Verificata",
+            status_offline: "⚪ Disconnessa",
+            status_recent: "🟠 Attiva di recente",
+            status_now: "🟡 Attiva ora",
+            status_online: "🟢 Online",
+            contact_btn: "💌 Contatta",
+            loading_text: "Caricamento profili...",
+            sticky_btn: "Registrati gratis ora",
+            footer_terms: "Termini",
+            footer_privacy: "Privacy",
+            footer_contact: "Contatto"
+        },
+        cs: {
+            login_btn: "Přihlásit se",
+            hero_title: "Najděte ideální ženy v {city}",
+            hero_subtitle: "Více než 12 000 aktivních uživatelek je nyní online.",
+            search_placeholder: "Hledat podle věku, jména...",
+            verified_badge: "✨ Ověřená",
+            status_offline: "⚪ Odpojena",
+            status_recent: "🟠 Nedávno aktivní",
+            status_now: "🟡 Aktivní nyní",
+            status_online: "🟢 Online",
+            contact_btn: "💌 Kontaktovat",
+            loading_text: "Načítání profilů...",
+            sticky_btn: "Zaregistrujte se nyní zdarma",
+            footer_terms: "Podmínky",
+            footer_privacy: "Soukromí",
+            footer_contact: "Kontakt"
+        },
+        fr: {
+            login_btn: "Se connecter",
+            hero_title: "Trouvez des femmes idéales à {city}",
+            hero_subtitle: "Plus de 12 000 utilisatrices actives sont en ligne de nos jours.",
+            search_placeholder: "Rechercher par âge, nom...",
+            verified_badge: "✨ Vérifiée",
+            status_offline: "⚪ Déconnectée",
+            status_recent: "🟠 Active récemment",
+            status_now: "🟡 Active maintenant",
+            status_online: "🟢 En ligne",
+            contact_btn: "💌 Contacter",
+            loading_text: "Chargement des profils...",
+            sticky_btn: "Inscrivez-vous gratuitement maintenant",
+            footer_terms: "Conditions",
+            footer_privacy: "Confidentialité",
+            footer_contact: "Contact"
+        },
+        sv: {
+            login_btn: "Logga in",
+            hero_title: "Hitta ideala kvinnor i {city}",
+            hero_subtitle: "Mer än 12 000 aktiva användare är online nu.",
+            search_placeholder: "Sök efter ålder, namn...",
+            verified_badge: "✨ Verifierad",
+            status_offline: "⚪ Frånkopplad",
+            status_recent: "🟠 Nyligen aktiv",
+            status_now: "🟡 Aktiv nu",
+            status_online: "🟢 Online",
+            contact_btn: "💌 Kontakta",
+            loading_text: "Laddar profiler...",
+            sticky_btn: "Registrera dig gratis nu",
+            footer_terms: "Villkor",
+            footer_privacy: "Integritet",
+            footer_contact: "Kontakt"
+        },
+        da: {
+            login_btn: "Log ind",
+            hero_title: "Find ideelle kvinder i {city}",
+            hero_subtitle: "Mere end 12.000 aktive brugere er online nu.",
+            search_placeholder: "Søg efter alder, navn...",
+            verified_badge: "✨ Verificeret",
+            status_offline: "⚪ Offline",
+            status_recent: "🟠 Aktiv for nylig",
+            status_now: "🟡 Aktiv nu",
+            status_online: "🟢 Online",
+            contact_btn: "💌 Kontakt",
+            loading_text: "Indlæser profiler...",
+            sticky_btn: "Tilmeld dig gratis nu",
+            footer_terms: "Vilkår",
+            footer_privacy: "Fortrolighed",
+            footer_contact: "Kontakt"
+        },
+        no: {
+            login_btn: "Logg inn",
+            hero_title: "Finn ideelle kvinner i {city}",
+            hero_subtitle: "Mer enn 12 000 aktive brukere er på nett nå.",
+            search_placeholder: "Sök etter alder, namn...",
+            verified_badge: "✨ Verifisert",
+            status_offline: "⚪ Frakoblet",
+            status_recent: "🟠 Nylig aktiv",
+            status_now: "🟡 Aktiv nå",
+            status_online: "🟢 På nett",
+            contact_btn: "💌 Kontakt",
+            loading_text: "Laster profiler...",
+            sticky_btn: "Registrer deg gratis nå",
+            footer_terms: "Vilkår",
+            footer_privacy: "Personvern",
+            footer_contact: "Kontakt"
+        },
+        pt: {
+            login_btn: "Entrar",
+            hero_title: "Encontre mulheres ideais em {city}",
+            hero_subtitle: "Mais de 12.000 utilizadoras ativas estão online agora.",
+            search_placeholder: "Buscar por idade, nome...",
+            verified_badge: "✨ Verificada",
+            status_offline: "⚪ Desconectada",
+            status_recent: "🟠 Ativa recentemente",
+            status_now: "🟡 Ativa agora",
+            status_online: "🟢 Online",
+            contact_btn: "💌 Contactar",
+            loading_text: "A carregar perfis...",
+            sticky_btn: "Registe-se gratuitamente agora",
+            footer_terms: "Termos",
+            footer_privacy: "Privacidade",
+            footer_contact: "Contacto"
+        },
+        en: {
+            login_btn: "Log in",
+            hero_title: "Find ideal women in {city}",
+            hero_subtitle: "More than 12,000 active users are online now.",
+            search_placeholder: "Search by age, name...",
+            verified_badge: "✨ Verified",
+            status_offline: "⚪ Offline",
+            status_recent: "🟠 Active recently",
+            status_now: "🟡 Active now",
+            status_online: "🟢 Online",
+            contact_btn: "💌 Contact",
+            loading_text: "Loading profiles...",
+            sticky_btn: "Register for free now",
+            footer_terms: "Terms",
+            footer_privacy: "Privacy",
+            footer_contact: "Contact"
+        }
+    };
+
+    // Función principal para cambiar las traducciones en la pantalla
+    function changeLanguage(lang) {
+        if (!translations[lang]) return;
+
+        // Cambiar textos planos
+        document.querySelectorAll("[data-i18n]").forEach(element => {
+            const key = element.getAttribute("data-i18n");
+            let text = translations[lang][key];
+            
+            if (text) {
+                if (key === "hero_title") {
+                    text = text.replace("{city}", uc);
+                    element.innerHTML = text.replace(uc, `<span id="city-name">${uc}</span>`);
+                } else {
+                    element.textContent = text;
+                }
+            }
+        });
+
+        // Cambiar placeholders de inputs
+        document.querySelectorAll("[data-i18n-placeholder]").forEach(element => {
+            const key = element.getAttribute("data-i18n-placeholder");
+            if (translations[lang][key]) {
+                element.setAttribute("placeholder", translations[lang][key]);
+            }
+        });
+
+        // Actualizar nombres de ciudad en las tarjetas de perfil
+        document.querySelectorAll(".profile-city").forEach(el => {
+            el.textContent = uc;
+        });
+
+        // Modificar indicador de idioma en el footer
+        document.getElementById("footer-lang").textContent = lang.toUpperCase();
+        
+        // Guardar preferencia manual para recordar en futuras visitas
+        localStorage.setItem("selectedLanguage", lang);
+    }
+
+    // Evento para cambio de idioma manual desde el menú desplegable
+    document.getElementById("language-switcher").addEventListener("change", (e) => {
+        changeLanguage(e.target.value);
+    });
+
+    // Detectar ciudad de forma automática mediante la API de ipinfo
+    fetch('https://ipinfo.io/json?token=cb2a7f0a4b6aed')
+        .then(r => r.json())
+        .then(d => {
+            if(d.city) { 
+                uc = d.city; 
+                const currentLang = document.getElementById("language-switcher").value;
+                changeLanguage(currentLang);
+            }
+        }).catch(() => {});
+
+    // Control de clics en los botones de "Contactar" dentro de las tarjetas
+    document.querySelectorAll('.card-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            window.location.href = AL;
+        });
+    });
+
+    // Lógica al iniciar la página: busca el idioma guardado, o detecta el del navegador
+    window.addEventListener("DOMContentLoaded", () => {
+        let savedLang = localStorage.getItem("selectedLanguage");
+        
+        if (!savedLang) {
+            // Obtener idioma del navegador (ej: "fr-FR" -> "fr")
+            const browserLang = navigator.language || navigator.userLanguage;
+            const shortLang = browserLang.toLowerCase().substring(0, 2);
+            
+            // Si el idioma del navegador está soportado lo usamos; si no, español por defecto
+            savedLang = translations[shortLang] ? shortLang : "es";
+        }
+        
+        document.getElementById("language-switcher").value = savedLang;
+        changeLanguage(savedLang);
+    });
+    </script>
+
+</body>
+</html>
